@@ -1,0 +1,87 @@
+/* Centers the form */
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  border: 3px solid #32a852;
+  border-radius: 8px;
+  padding: 30px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  color: #222;
+}
+
+.entry-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+input,
+select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+select {
+  background-color: #fff;
+}
+
+.checkbox {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+button {
+  align-self: center;
+  width: 120px;
+  padding: 10px 0;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+button:hover {
+  background-color: #218838;
+}
+
+/* displays submitted data */
+.output {
+  margin-top: 30px;
+  border-top: 2px solid #32a852;
+  padding-top: 20px;
+}
+
+.output h3 {
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.output p {
+  margin: 5px 0;
+  line-height: 1.5;
+}
